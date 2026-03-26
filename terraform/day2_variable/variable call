@@ -1,0 +1,7 @@
+terraform apply -var="environment=production"
+
+# To deploy to Dev
+terraform apply -var-file="dev.tfvars"
+
+# To deploy to Prod
+terraform apply -var-file="prod.tfvars"

@@ -1,0 +1,6 @@
+resource_group_name  = "rg-storage-demo_2"
+location             = "East US"
+storage_account_name = "demostoragemayank"
+tier                 = "Standard"
+replication          = "LRS"
+environment          = "staging"

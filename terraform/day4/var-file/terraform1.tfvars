@@ -1,0 +1,6 @@
+resource_group_name  = "rg-storage-terraformabc-001"
+location             = "East US"
+storage_account_name = "stterraformabcstorage200"
+tier                 = "Standard"
+replication          = "LRS"
+environment          = "uat"    

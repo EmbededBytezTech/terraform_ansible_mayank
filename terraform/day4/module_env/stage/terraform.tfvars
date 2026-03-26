@@ -1,0 +1,6 @@
+resource_group_name  = "rg-storage-staging-001"
+location             = "East US"
+storage_account_name = "ststagestorage001"
+tier                 = "Standard"
+replication          = "LRS"
+environment          = "staging"

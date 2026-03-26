@@ -1,0 +1,6 @@
+resource_group_name  = "rg-storage-commondev-001"
+location             = "East US"
+storage_account_name = "stcommondevstorage001"
+tier                 = "Standard"
+replication          = "LRS"
+environment          = "dev"    

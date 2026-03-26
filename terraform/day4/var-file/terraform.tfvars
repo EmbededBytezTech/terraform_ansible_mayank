@@ -1,0 +1,6 @@
+resource_group_name  = "rg-storage-terraform-001"
+location             = "East US"
+storage_account_name = "stterraformstorage00100"
+tier                 = "Standard"
+replication          = "LRS"
+environment          = "dev"    

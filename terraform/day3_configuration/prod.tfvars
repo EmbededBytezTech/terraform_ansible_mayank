@@ -1,0 +1,6 @@
+resource_group_name  = "rg-storage-demo_prod"
+location             = "East US"
+storage_account_name = "demostorageshreeprod"
+tier                 = "Standard"
+replication          = "LRS"
+environment          = "prod"

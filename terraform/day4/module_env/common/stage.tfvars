@@ -1,0 +1,6 @@
+resource_group_name  = "rg-storage-commonstage-001"
+location             = "East US"
+storage_account_name = "stcommonstagestorage001"
+tier                 = "Standard"
+replication          = "LRS"
+environment          = "stage"    
